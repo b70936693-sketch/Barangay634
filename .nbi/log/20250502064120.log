@@ -1,0 +1,262 @@
+[2025-05-02 06:41:20.871]: entering -- org.netbeans.installer.Installer.main():61
+[2025-05-02 06:41:20.875]: initializing the installer engine
+[2025-05-02 06:41:20.875]:     entering -- org.netbeans.installer.Installer.<init>():96
+[2025-05-02 06:41:20.875]:     ... initializing ErrorHandler
+[2025-05-02 06:41:20.877]:     ... end of ErrorHandler initialization
+[2025-05-02 06:41:20.878]:     exiting -- org.netbeans.installer.Installer.<init>():96
+[2025-05-02 06:41:20.878]:     entering -- org.netbeans.installer.Installer.<init>():97
+[2025-05-02 06:41:20.878]:     dumping target system information
+[2025-05-02 06:41:20.878]:         system properties:
+[2025-05-02 06:41:20.879]:             file.encoding => UTF-8
+[2025-05-02 06:41:20.880]:             file.separator => \
+[2025-05-02 06:41:20.880]:             java.class.path => C:\Users\Sarah\AppData\Local\Temp\\NBI33877.tmp\bundle.jar
+[2025-05-02 06:41:20.880]:             java.class.version => 68.0
+[2025-05-02 06:41:20.880]:             java.home => C:\Program Files\Java\jdk-24
+[2025-05-02 06:41:20.880]:             java.io.tmpdir => C:\Users\Sarah\AppData\Local\Temp\
+[2025-05-02 06:41:20.880]:             java.library.path => C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\PostgreSQL\17\bin;C:\Users\Sarah\AppData\Local\Microsoft\WindowsApps;C:\Users\Sarah\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Sarah\AppData\Roaming\npm;.
+[2025-05-02 06:41:20.880]:             java.runtime.name => Java(TM) SE Runtime Environment
+[2025-05-02 06:41:20.880]:             java.runtime.version => 24+36-3646
+[2025-05-02 06:41:20.880]:             java.specification.name => Java Platform API Specification
+[2025-05-02 06:41:20.881]:             java.specification.vendor => Oracle Corporation
+[2025-05-02 06:41:20.881]:             java.specification.version => 24
+[2025-05-02 06:41:20.881]:             java.vendor => Oracle Corporation
+[2025-05-02 06:41:20.881]:             java.vendor.url => https://java.oracle.com/
+[2025-05-02 06:41:20.881]:             java.vendor.url.bug => https://bugreport.java.com/bugreport/
+[2025-05-02 06:41:20.881]:             java.version => 24
+[2025-05-02 06:41:20.881]:             java.version.date => 2025-03-18
+[2025-05-02 06:41:20.881]:             java.vm.compressedOopsMode => 32-bit
+[2025-05-02 06:41:20.881]:             java.vm.info => mixed mode, sharing
+[2025-05-02 06:41:20.881]:             java.vm.name => Java HotSpot(TM) 64-Bit Server VM
+[2025-05-02 06:41:20.881]:             java.vm.specification.name => Java Virtual Machine Specification
+[2025-05-02 06:41:20.881]:             java.vm.specification.vendor => Oracle Corporation
+[2025-05-02 06:41:20.881]:             java.vm.specification.version => 24
+[2025-05-02 06:41:20.882]:             java.vm.vendor => Oracle Corporation
+[2025-05-02 06:41:20.882]:             java.vm.version => 24+36-3646
+[2025-05-02 06:41:20.882]:             jdk.debug => release
+[2025-05-02 06:41:20.882]:             line.separator => 
+[2025-05-02 06:41:20.882]:             native.encoding => Cp1252
+[2025-05-02 06:41:20.882]:             netbeans.default_cachedir_root => C:\Users\Sarah\AppData\Local\NetBeans\Cache
+[2025-05-02 06:41:20.882]:             netbeans.default_userdir_root => C:\Users\Sarah\AppData\Roaming\NetBeans
+[2025-05-02 06:41:20.882]:             os.arch => amd64
+[2025-05-02 06:41:20.882]:             os.name => Windows 11
+[2025-05-02 06:41:20.882]:             os.version => 10.0
+[2025-05-02 06:41:20.882]:             path.separator => ;
+[2025-05-02 06:41:20.882]:             stderr.encoding => Cp1252
+[2025-05-02 06:41:20.882]:             stdout.encoding => Cp1252
+[2025-05-02 06:41:20.882]:             sun.arch.data.model => 64
+[2025-05-02 06:41:20.882]:             sun.boot.library.path => C:\Program Files\Java\jdk-24\bin
+[2025-05-02 06:41:20.882]:             sun.cpu.endian => little
+[2025-05-02 06:41:20.883]:             sun.cpu.isalist => amd64
+[2025-05-02 06:41:20.883]:             sun.io.unicode.encoding => UnicodeLittle
+[2025-05-02 06:41:20.883]:             sun.java.command => org.netbeans.installer.Installer
+[2025-05-02 06:41:20.883]:             sun.java.launcher => SUN_STANDARD
+[2025-05-02 06:41:20.883]:             sun.jnu.encoding => Cp1252
+[2025-05-02 06:41:20.883]:             sun.management.compiler => HotSpot 64-Bit Tiered Compilers
+[2025-05-02 06:41:20.883]:             sun.os.patch.level => 
+[2025-05-02 06:41:20.883]:             user.country => US
+[2025-05-02 06:41:20.883]:             user.dir => C:\Users\Sarah\Downloads
+[2025-05-02 06:41:20.883]:             user.home => C:\Users\Sarah
+[2025-05-02 06:41:20.883]:             user.language => en
+[2025-05-02 06:41:20.883]:             user.name => Sarah
+[2025-05-02 06:41:20.883]:             user.script => 
+[2025-05-02 06:41:20.883]:             user.timezone => Asia/Manila
+[2025-05-02 06:41:20.883]:             user.variant => 
+[2025-05-02 06:41:20.883]:     ... end of target system information
+[2025-05-02 06:41:20.884]:     exiting -- org.netbeans.installer.Installer.<init>():97
+[2025-05-02 06:41:20.942]:     loading jni library
+[2025-05-02 06:41:20.942]:         library resource path: native/jnilib/windows/windows-x64.dll
+[2025-05-02 06:41:21.259]:         library file path: C:\Users\Sarah\AppData\Local\Temp\nbi-1786953009301548340.tmp
+[2025-05-02 06:41:21.279]:         ... successfully loaded the library
+[2025-05-02 06:41:21.292]:     entering -- org.netbeans.installer.Installer.<init>():102
+[2025-05-02 06:41:21.292]:     parsing command-line arguments
+[2025-05-02 06:41:21.296]:         ... no command line arguments were specified
+[2025-05-02 06:41:21.297]:     ... finished parsing command line arguments
+[2025-05-02 06:41:21.297]:     exiting -- org.netbeans.installer.Installer.<init>():102
+[2025-05-02 06:41:21.297]:     entering -- org.netbeans.installer.Installer.<init>():103
+[2025-05-02 06:41:21.297]:     loading engine properties
+[2025-05-02 06:41:21.297]:         loading engine properties
+[2025-05-02 06:41:21.302]:             loading nbi.wizard.ui.swing.frame.width.default => 600
+[2025-05-02 06:41:21.302]:             loading nbi.wizard.ui.swing.frame.width.gtk => 704
+[2025-05-02 06:41:21.302]:             loading nbi.wizard.ui.swing.frame.head.right.image => resource:org/netbeans/installer/wizard/wizard-description-background.png
+[2025-05-02 06:41:21.302]:             loading nbi.wizard.ui.swing.frame.minimum.width.nimbus => 624
+[2025-05-02 06:41:21.302]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.xp => 450
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.minimum.height.nimbus => 512
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.title.prefix => Apache NetBeans IDE Installer
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.width.nimbus => 624
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.width.win.xp => 600
+[2025-05-02 06:41:21.303]:             loading nbi.overall.license.jdk5.resource => org/netbeans/installer/product/components/netbeans-license-jdk5.txt
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.minimum.height.win.classic => 442
+[2025-05-02 06:41:21.303]:             loading nbi.overall.license.jtb.resource => org/netbeans/installer/product/components/netbeans-license-jtb.txt
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.height.motif => 470
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.minimum.width.default => 600
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.height.aqua => 480
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.xp => 600
+[2025-05-02 06:41:21.303]:             loading nbi.overall.license.jdk6.resource => org/netbeans/installer/product/components/netbeans-license-jdk6.txt
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.minimum.height.aqua => 480
+[2025-05-02 06:41:21.303]:             loading nbi.wizard.ui.swing.frame.minimum.height.default => 500
+[2025-05-02 06:41:21.303]:             loading nbi.overall.license.mysql.resource => org/netbeans/installer/product/components/netbeans-license-mysql.txt
+[2025-05-02 06:41:21.303]:             loading nbi.product.suggest.install => true
+[2025-05-02 06:41:21.304]:             loading nbi.wizard.ui.swing.frame.icon => resource:org/netbeans/installer/wizard/wizard-icon.png
+[2025-05-02 06:41:21.304]:             loading nbi.wizard.ui.swing.frame.width.aqua => 640
+[2025-05-02 06:41:21.304]:             loading nbi.wizard.ui.swing.frame.minimum.height.motif => 470
+[2025-05-02 06:41:21.304]:             loading nbi.wizard.ui.swing.frame.minimum.height.gtk => 528
+[2025-05-02 06:41:21.304]:             loading nbi.product.remove.corrupted.products.silently => true
+[2025-05-02 06:41:21.304]:             loading nbi.wizard.ui.swing.frame.width.motif => 624
+[2025-05-02 06:41:21.304]:             loading nbi.wizard.ui.swing.frame.minimum.width.win.classic => 588
+[2025-05-02 06:41:21.304]:             loading nbi.wizard.ui.swing.welcome.left.bottom.image => resource:org/netbeans/installer/wizard/components/panels/netbeans/resources/welcome-left-bottom.png
+[2025-05-02 06:41:21.305]:             loading nbi.macosx.application.directory.name => NetBeans IDE Installer
+[2025-05-02 06:41:21.305]:             loading nbi.overall.license.resource => org/netbeans/installer/product/components/netbeans-license.txt
+[2025-05-02 06:41:21.305]:             loading nbi.wizard.ui.swing.frame.height.gtk => 528
+[2025-05-02 06:41:21.305]:             loading nbi.wizard.ui.swing.frame.minimum.width.metal => 624
+[2025-05-02 06:41:21.305]:             loading nbi.wizard.ui.swing.frame.minimum.width.motif => 624
+[2025-05-02 06:41:21.305]:             loading nbi.wizard.ui.swing.frame.height.metal => 470
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.minimum.width.gtk => 704
+[2025-05-02 06:41:21.306]:             loading nbi.junit.license.resource => org/netbeans/installer/product/components/junit-license.txt
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.width.metal => 624
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.height.default => 500
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.height.win.classic => 442
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.height.win.xp => 450
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.height.nimbus => 512
+[2025-05-02 06:41:21.306]:             loading nbi.overall.license.javafx.resource => org/netbeans/installer/product/components/netbeans-license-javafx.txt
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.title.pattern => {0}
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.width.win.classic => 588
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.minimum.height.metal => 470
+[2025-05-02 06:41:21.306]:             loading nbi.wizard.ui.swing.frame.minimum.width.aqua => 640
+[2025-05-02 06:41:21.307]:     ... finished loading engine properties
+[2025-05-02 06:41:21.307]:     exiting -- org.netbeans.installer.Installer.<init>():103
+[2025-05-02 06:41:21.307]:     initializing the local directory
+[2025-05-02 06:41:21.307]:         ... custom local directory was not specified, using the default
+[2025-05-02 06:41:21.307]:         ... local directory: C:\Users\Sarah\.nbi
+[2025-05-02 06:41:21.308]:     ... finished initializing local directory
+[2025-05-02 06:41:21.339]:     entering -- org.netbeans.installer.Installer.<init>():109
+[2025-05-02 06:41:21.340]:     ... initializing DownloadManager
+[2025-05-02 06:41:21.351]:         file not exist, queue is empty!
+[2025-05-02 06:41:21.362]:     ... end of initializing DownloadManager
+[2025-05-02 06:41:21.362]:     exiting -- org.netbeans.installer.Installer.<init>():109
+[2025-05-02 06:41:21.362]:     entering -- org.netbeans.installer.Installer.<init>():110
+[2025-05-02 06:41:21.362]:     ... initializing Registry
+[2025-05-02 06:41:21.379]:     ... end of initializing ErrorHandler
+[2025-05-02 06:41:21.380]:     exiting -- org.netbeans.installer.Installer.<init>():110
+[2025-05-02 06:41:21.380]:     entering -- org.netbeans.installer.Installer.<init>():111
+[2025-05-02 06:41:21.380]:     ... initializing Wizard
+[2025-05-02 06:41:21.710]:         ... loading registry from resource:data/registry.xml
+[2025-05-02 06:41:21.791]:         entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2025-05-02 06:41:21.791]:         validating previous installations
+[2025-05-02 06:41:21.792]:         ... validating installations finished
+[2025-05-02 06:41:21.792]:         exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2025-05-02 06:41:21.802]:         Can`t load message in bundle org.netbeans.installer.wizard.components.panels.netbeans.Bundle for key NPrISP.installation.folders using [jdk.internal.loader.ClassLoaders$AppClassLoader@11a4022a] classloader
+[2025-05-02 06:41:21.817]:     ... end of initializing Wizard
+[2025-05-02 06:41:21.817]:     exiting -- org.netbeans.installer.Installer.<init>():111
+[2025-05-02 06:41:21.817]:     creating lock file
+[2025-05-02 06:41:21.818]:         ... created lock file: C:\Users\Sarah\.nbi\.nbilock
+[2025-05-02 06:41:21.818]:     finished creating lock file
+[2025-05-02 06:41:21.819]: ... finished initializing the engine
+[2025-05-02 06:41:21.819]: exiting -- org.netbeans.installer.Installer.main():61
+[2025-05-02 06:41:21.819]: entering -- org.netbeans.installer.Installer.main():61
+[2025-05-02 06:41:21.819]: starting the installer
+[2025-05-02 06:41:21.823]:     ... initializing look and feel
+[2025-05-02 06:41:21.823]:         ... custom look and feel class name was not specified, using system default
+[2025-05-02 06:41:21.969]:         ... class name: com.sun.java.swing.plaf.windows.WindowsLookAndFeel
+[2025-05-02 06:41:21.970]:         ... get installed L&Fs
+[2025-05-02 06:41:22.066]:         ... set specified L&F
+[2025-05-02 06:41:22.121]:         ... check headless
+[2025-05-02 06:41:22.121]:         ... creating JFileChooser object to check possible issues with UI
+[2025-05-02 06:41:23.462]:         ... getting default Toolkit to check possible issues with UI
+[2025-05-02 06:41:23.462]:         ... creating JProgressBar object to check possible issues with UI
+[2025-05-02 06:41:23.471]:         ... all UI checks done
+[2025-05-02 06:41:23.472]:         ... L&F is set
+[2025-05-02 06:41:23.472]:     ... initializing L&F finished
+[2025-05-02 06:41:23.822]:     NameResolver - to parse &Help!
+[2025-05-02 06:41:23.839]:     NameResolver - to parse < &Back
+[2025-05-02 06:41:23.841]:     NameResolver - to parse &Next >
+[2025-05-02 06:41:23.843]:     NameResolver - to parse Cancel
+[2025-05-02 06:41:23.847]:     NameResolver - to parse Configuring the Installer...
+[2025-05-02 06:41:23.848]:     NameResolver - to parse Configuring the Installer...
+[2025-05-02 06:41:23.859]:     NameResolver - to parse Configuring the Installer...
+[2025-05-02 06:41:23.861]:     NameResolver - to parse Configuring the Installer...
+[2025-05-02 06:41:23.863]:     NameResolver - to parse Please wait while Apache NetBeans IDE installer initializes
+[2025-05-02 06:41:23.950]:     NameResolver - to parse Configuring the Installer...
+[2025-05-02 06:41:23.952]:     NameResolver - to parse Please wait while Apache NetBeans IDE installer initializes
+[2025-05-02 06:41:23.954]: ... finished starting the installer
+[2025-05-02 06:41:23.955]: exiting -- org.netbeans.installer.Installer.main():61
+[2025-05-02 06:41:23.955]: NameResolver - to parse Configuring the Installer...
+[2025-05-02 06:41:23.959]: entering -- org.netbeans.installer.wizard.components.actions.InitializeRegistryAction.execute():53
+[2025-05-02 06:41:23.960]: initializing product registry
+[2025-05-02 06:41:23.960]:     entering -- org.netbeans.installer.product.Registry.initializeRegistry():171
+[2025-05-02 06:41:23.961]:     initializing product registry properties
+[2025-05-02 06:41:23.961]:         initializing local product cache directory
+[2025-05-02 06:41:23.963]:         ... C:\Users\Sarah\.nbi\product-cache
+[2025-05-02 06:41:23.963]:         initializing local product registry file
+[2025-05-02 06:41:23.967]:             ... C:\Users\Sarah\.nbi\registry.xml
+[2025-05-02 06:41:23.968]:             initializing local product registry stub uri
+[2025-05-02 06:41:23.968]:             ... resource:org/netbeans/installer/product/default-registry.xml
+[2025-05-02 06:41:23.969]:             initializing bundled product registry uri
+[2025-05-02 06:41:23.969]:             ... resource:data/registry.xml
+[2025-05-02 06:41:23.969]:             initializing product registry schema uri
+[2025-05-02 06:41:23.969]:             ... resource:org/netbeans/installer/product/registry.xsd
+[2025-05-02 06:41:23.969]:             initializing remote product registries uris
+[2025-05-02 06:41:23.969]:             initializing state file schema uri
+[2025-05-02 06:41:23.969]:             ... resource:org/netbeans/installer/product/state-file.xsd
+[2025-05-02 06:41:23.970]:             initializing default state file uri
+[2025-05-02 06:41:23.970]:             ... resource:org/netbeans/installer/product/default-state-file.xml
+[2025-05-02 06:41:23.970]:             initializing target platform
+[2025-05-02 06:41:23.970]:             ... windows-x64
+[2025-05-02 06:41:23.970]:     initializing product registry properties
+[2025-05-02 06:41:23.971]:     exiting -- org.netbeans.installer.product.Registry.initializeRegistry():171
+[2025-05-02 06:41:23.976]:     ... loading registry from file:/C:/Users/Sarah/.nbi/registry.xml
+[2025-05-02 06:41:24.040]:     entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2025-05-02 06:41:24.040]:     validating previous installations
+[2025-05-02 06:41:24.075]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.089]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.106]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.119]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.127]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.135]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.137]:     ... validating installations finished
+[2025-05-02 06:41:24.137]:     exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2025-05-02 06:41:24.138]:     ... loading registry from resource:data/registry.xml
+[2025-05-02 06:41:24.195]:     entering -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2025-05-02 06:41:24.195]:     validating previous installations
+[2025-05-02 06:41:24.196]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.199]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.202]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.204]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.206]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.208]:         NameResolver - to parse C:\Program Files\NetBeans-20
+[2025-05-02 06:41:24.210]:     ... validating installations finished
+[2025-05-02 06:41:24.211]:     exiting -- org.netbeans.installer.product.Registry.loadProductRegistry():982
+[2025-05-02 06:41:24.212]: ... product registry initialization complete
+[2025-05-02 06:41:24.213]: exiting -- org.netbeans.installer.wizard.components.actions.InitializeRegistryAction.execute():53
+[2025-05-02 06:41:24.215]: ... bundledProductSkip = null
+[2025-05-02 06:41:24.215]: ... bundledProductToInstall = null
+[2025-05-02 06:41:24.247]: NameResolver - to parse resource:org/netbeans/installer/wizard/components/panels/netbeans/resources/welcome-left-bottom.png
+[2025-05-02 06:41:24.263]: NameResolver - to parse &Help!
+[2025-05-02 06:41:24.265]: NameResolver - to parse < &Back
+[2025-05-02 06:41:24.267]: NameResolver - to parse &Next >
+[2025-05-02 06:41:24.267]: NameResolver - to parse Cancel
+[2025-05-02 06:41:24.268]: NameResolver - to parse <html><h2 style="color: #FF8E00; bold">Welcome to the Apache NetBeans IDE 20 Installer</h2>
+[2025-05-02 06:41:24.270]: NameResolver - to parse </html>
+[2025-05-02 06:41:24.270]: NameResolver - to parse text/html
+[2025-05-02 06:41:24.366]: NameResolver - to parse <html>
+[2025-05-02 06:41:24.366]: NameResolver - to parse The installer will install the NetBeans IDE with the following packs and runtimes.<br>Click Customize to select the packs and runtimes to install.<br><br>
+[2025-05-02 06:41:24.367]: NameResolver - to parse text/html
+[2025-05-02 06:41:24.373]: NameResolver - to parse <html>
+[2025-05-02 06:41:24.373]: NameResolver - to parse {0} <span style="color: gray">(Already Installed)</span><br>
+[2025-05-02 06:41:24.374]: NameResolver - to parse {0} <span style="color: gray">(Already Installed)</span><br>
+[2025-05-02 06:41:24.374]: NameResolver - to parse {0} <span style="color: gray">(Already Installed)</span><br>
+[2025-05-02 06:41:24.375]: NameResolver - to parse {0} <span style="color: gray">(Already Installed)</span><br>
+[2025-05-02 06:41:24.375]: NameResolver - to parse {0} <span style="color: gray">(Already Installed)</span><br>
+[2025-05-02 06:41:24.376]: NameResolver - to parse </html>
+[2025-05-02 06:41:24.376]: NameResolver - to parse text/html
+[2025-05-02 06:41:24.383]: NameResolver - to parse &Customize...
+[2025-05-02 06:41:24.421]: NameResolver - to parse All of the available components are already installed. Click Cancel to exit the installer.
+[2025-05-02 06:41:24.426]: NameResolver - to parse All of the available components are already installed. Click Cancel to exit the installer.
+[2025-05-02 06:41:24.461]: NameResolver - to parse <dummy description>
+[2025-05-02 06:41:26.428]: NameResolver - to parse All of the available components are already installed. Click Cancel to exit the installer.
+[2025-05-02 06:41:28.429]: NameResolver - to parse All of the available components are already installed. Click Cancel to exit the installer.
+[2025-05-02 06:41:30.380]: NameResolver - to parse Cancel
+[2025-05-02 06:41:30.381]: NameResolver - to parse Are you sure you want to cancel?
+[2025-05-02 06:41:30.382]: ... showing Yes/No dialog
+[2025-05-02 06:41:30.382]:     title: Cancel
+[2025-05-02 06:41:30.383]:     message: Are you sure you want to cancel?
+[2025-05-02 06:41:32.182]: ... dialog closed, choice : yes

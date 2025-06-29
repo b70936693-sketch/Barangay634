@@ -1,0 +1,127 @@
+{
+   "checksum": "4c961fb4e5d93613a18e595d1de5e07b",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13339086563598261",
+            "date_last_used": "0",
+            "guid": "b8642226-d403-4c80-894a-61f5f7011b07",
+            "id": "5",
+            "name": "",
+            "type": "url",
+            "url": "file:///C:/Users/Public/Desktop/Google%20Chrome.lnk"
+         } ],
+         "date_added": "13391941463359225",
+         "date_last_used": "0",
+         "date_modified": "13339086563598261",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13368789817095382",
+            "date_last_used": "0",
+            "guid": "533fe1ac-2cb3-4d3c-b0c8-131f9d16dd06",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Eligibility & Registration Requirements | NMAT Online Registration System",
+            "type": "url",
+            "url": "https://www.cem-inc.org.ph/nmat/eligibility-registration-requirements"
+         }, {
+            "date_added": "13368790807682807",
+            "date_last_used": "0",
+            "guid": "5584c3b8-1c12-4c7f-8c36-6e5b24eaa35f",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "College of Medicine - University of the Philippines Manila",
+            "type": "url",
+            "url": "https://cm.upm.edu.ph/p/surgery/"
+         } ],
+         "date_added": "13391941463359234",
+         "date_last_used": "0",
+         "date_modified": "13368790807682807",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13260248682433049",
+            "date_last_used": "0",
+            "guid": "f92e7606-55ff-41cd-911b-73792de651db",
+            "id": "6",
+            "name": "Cosmotalents",
+            "type": "url",
+            "url": "https://cosmotalents.com/"
+         }, {
+            "date_added": "13323483671280868",
+            "date_last_used": "13334747819389601",
+            "guid": "82d75f22-e7ad-48e2-8028-06ed3fbc5920",
+            "id": "7",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Appointment System",
+            "type": "url",
+            "url": "https://apps.pup.edu.ph/appointment/Student"
+         }, {
+            "date_added": "13283777481125981",
+            "date_last_used": "0",
+            "guid": "ff74c98a-2a3d-4b57-9fff-035ed73f7214",
+            "id": "8",
+            "name": "Banco De Oro",
+            "type": "url",
+            "url": "https://online.bdo.com.ph/sso/login?josso_back_to=https://online.bdo.com.ph/sso/josso_security_check"
+         }, {
+            "date_added": "13347443643027900",
+            "date_last_used": "0",
+            "guid": "55917b31-8dff-4ceb-806a-9040920e714a",
+            "id": "9",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "New tab",
+            "type": "url",
+            "url": "chrome-native://newtab/"
+         }, {
+            "date_added": "13357104189554465",
+            "date_last_used": "0",
+            "guid": "10464dda-e388-4035-bbe7-20c14f1ceaed",
+            "id": "10",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "What is Self-Concept Theory? A Psychologist Explains",
+            "type": "url",
+            "url": "https://positivepsychology.com/self-concept/"
+         }, {
+            "date_added": "13357104197515468",
+            "date_last_used": "0",
+            "guid": "f72f7eed-467d-487c-a345-bc4de30cedab",
+            "id": "11",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Self-Esteem",
+            "type": "url",
+            "url": "https://www.weber.edu/CounselingCenter/self-esteem.html"
+         } ],
+         "date_added": "13391941463359236",
+         "date_last_used": "0",
+         "date_modified": "13357104197515468",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CocCCuYBCIiBAhLfASAAkgHZAQrWAQoOY2hyb21lX3N5bmNfYm0SBTUxIWJtGhIJYK535VE1BgARYK535VE1BgAiNAnOkE/lUTUGABADGdaX8czk0b+sIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEiNAnOkE/lUTUGABADGdaX8czk0b+sIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEiNAnOkE/lUTUGABADGdaX8czk0b+sIAEqHDUxIWJtL2ZkOjkxNjM3MjM1NTk0Njg4OTMxNjEpCpR55VE1BgASACoYaXRSQVFZR2hGUFp0VFlNeldVOUhudz09SAMS7AEIDRLnAQocdXcvcG5wS0YyS3Z4WDBBVTNyL1A5clZ6TVhRPRJmWjpBRHF0QVp6Ym1JajFHRXhVM2lQNmNQTjZYSXNaekhKWVJDR25UUXcycE4vbmxOcy8vaEFIOXlGNEpvcitWenk2bWdvbSs4YUgyV0QraWMwSkRxOGxab3NFdUhpejFCMFpyZz09GAAgACgAMMTK9ZaeiIgDOIKZwsqXMkCCmcLKlzJKHENrdVJYK2NsNiswQWdLTHA4cEFUd1FZTWdsND1aHyIduzVuRVE4QlcxU2JFQ3QrelJGblBhTjJyRXNQOD1lvP5/rRLsAQgKEucBChxjV3FQbjZsMDZKOGJ6enNoVk8zNTRwckJPbzQ9EmZaOkFEcXRBWnpibUlqMUdFeFUzaVA2Y1BONlhJc1o1b2VSVFVJamkwRFlNUHZYUEgzOG9jNVVXWXNyY3VuR2lhd0dzZnhqb2JLdTNYZ3Z2SUlwbzN4Y0F2VlQ1OXM4dEVlQU1RPT0YACAAKAAw+pLUiL+CiAM4+ZW27JYyQPmVtuyWMkoca1ZQMFVjcDIzTDVNbSsvZTBTZUdmZmMza2NRPVofIh39L3EwOGVpQ25zdjFNcGVJSnRKaTVzRnhrZHZvPWX9TP7GEsMBCAISvgEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SZlo6QURxdEFaeDk2M0tuNUdsNTcrR3gwM0ZkVkl6R1Q3UFptdUMvK25nSVhYYllkSER1SFRZR1d5dVY1Q2lIR0VNdVJvUWQ3WlMybkRaOEFiWVovQ0FHd0RWcDFRSDA2NDhjQkE9PRgAIAAoADDOob6qnqqNAzgAQABKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAEuwBCAgS5wEKHDB4UUU4ZHZOTHBXOGgxdGFoSU5WYi96VnNUTT0SZlo6QURxdEFaemJtSWoxR0V4VTNpUDZjUE42WElzWmkxeU9WdW1wQXJlc2NhUVROZmdOTy9HYzd3dytES0R1T2JmVlhMdVBsKzNjcW9zc3JhcEFyZ21YY0IrbGtrYkdzY09xNkE9PRgAIAAoADD6ktSIv4KIAzj4lbbsljJA+JW27JYyShx3SVNZM2JnblBPUmpTcUw0Unp4WHg1SDNmZjA9Wh8iHfZ0SmlqOFFrT1V1Rkd5amNISmt5YllWN0J5U2s9ZfEAvZ4S6wEIDBLmAQocRHV5QW5WSHROUDJsenpVcEhndVc0M2s0KzVBPRJmWjpBRHF0QVp6Ym1JajFHRXhVM2lQNmNQTjZYSXNaY3FFRUZlaU9kN1dZNG5aV3gvR2hCT1UyWnNDYmM4MC9BVkdtT1RXRU01cXlCZEVITE92QkZpWE5XaDM5THUwUU9lQ2lJUT09GAAgACgAMMCyxL6aiIgDOIfehcqXMkCH3oXKlzJKHFRQZnR2TnowaGV3WGllUWp6SDlBRndrbWUxRT1aHiIcd0plMng1OEFoUmRhbmRJTlV3OGduNU5nd0FBPWXT7VJMEuwBCAcS5wEKHHhYSkZCS1VUdGkwME43R3FBd2FXNnZha2g5OD0SZlo6QURxdEFaemJtSWoxR0V4VTNpUDZjUE42WElzWk16TTdzZ3hvdUNGSkliWDE1elBpK1I1ZTMxTWNhdE5KZFFjMDIxRXBmaUdwL2FzcVZ1eDZVVStyZzhFQmFndkQ4b01wYVE9PRgAIAAoADDAxK2XuqmAAzj0hbLm7jBA9IWy5u4wShwwLzFKc0d2MU42ZDZxRjFnbVN6ODRmZ3VpdUE9Wh8iHexrcWFWRkhrZXNPdFJBM3ZBeUpGejVCVkh1T0U9ZYszfa8S7AEIBRLnAQocdlRyc25JbGZRY1pPZzRpZ1IxTTFOUnNZOXp3PRJmWjpBRHF0QVp6Ym1JajFHRXhVM2lQNmNQTjZYSXNaVFQvMXVjOE9Pd3luV0NLSUh4Z1ZVRWlOZVNYeFA5RUJmRittRVdzWDRiMDZUaHUrYldrUDdFWExNN2pOcjJWckN3QVhXdz09GAAgACgAMMLctp7dp4EDOI6Ct/aoMUCOgrf2qDFKHGJ3OWZJaEhWem5PSGZyakxkRUpqMWdBYUNFMD1aHyId3U82M0JUaWljWWpDVEMrc0x0OHF5SkluQTRpST1lAAAAABLsAQgLEucBChxndFpvc3krMFhVNHVodzV6NVlVZFJUY25sUEU9EmZaOkFEcXRBWnpibUlqMUdFeFUzaVA2Y1BONlhJc1p0dUc2alh1Rk4yS2lnRUpkV1JZOEhndlR4enBmVGpUa3Q0SThqUDVLVVR0ZWp0eHJDT0M5dEZIRnpJWGd4VFFsZmlZVjRRPT0YACAAKAAw+pLUiL+CiAM4+ZW27JYyQPmVtuyWMkocSjJNdHNNZFhSTm01eWppalpJdHdCeXduRENJPVofIh3+UDFyMlJOZ2poVEN0WVYrN3M1eDNUL3ErZUVjPWVuiHoYEsMBCAMSvgEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SZlo6QURxdEFad2RsK1lLZDBSS2lkMzdkbS9GenE4Vm1zbnl2R3BNUmVqUlFCSERCLzFEZEw1UUYyekEyY0FUam95eVNzd0RBQldGSEpXMnlreTBYVXFTM3ZyTkwzMXRJRnVEMkE9PRgAIAAoADDOob6qnqqNAzgAQABKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAEqwCCAYSpwIKHHRrUGoyWnROeS8zekxJOUNvY1lKbGdWZUxoRT0SpgFaOkFEcXRBWnhZRHdDNGk0VjQ0ZDlraWFVVXlMVTJLTzJWSnh3UTJldXlwQ1EwVm92N2pXODBGUzZIVUJzZ2pnK0xxYVJyQks1RGw2RTNsaUljenNaUHIyL3dhcFZBNWpjbHEwZ1phZlhYYU00aUZSV2RBbnZKcmlUUGdPN09UUEZnSzBkbi91VDdTcmE1Y0JTVFd3Umt5d0xhbUMzUnV6T2Z3dz09GAAgACgAMNnR2d+sjvgCONbPzJ2DL0DWz8ydgy9KHFIzY0diWUVxVDFhbEVaSStEaTJZNmJHMXlWdz1aHiIcY3lTZlB6MG1jRUVUVmQxM1JVRmdVYnJMWU84PWWFivDSEuwBCAkS5wEKHDRRcFlZRXhjcktlMCtpY1M2Z3EzZityT1pHOD0SZlo6QURxdEFaemJtSWoxR0V4VTNpUDZjUE42WElzWlVrQi9qWWZBVVNnb2RjczZDSVJVWU4wS1Vkd0VDVjlNTFNBNUhMS2ZqN2pPbUdXTCtlVCtXd3RiR3FWczRTektJQ09MUVE9PRgAIAAoADD6ktSIv4KIAzj5lbbsljJA+ZW27JYyShxZUEFDVkNPQzNLMk45S2RaUHRBZFloK08yYmM9Wh8iHftiTVRyVUZhcGRHZUlHbTJwZ3lNTWZlQ3paa009ZQAAAAASqwEIARKmAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRJOWjpBRHF0QVp6dUxlUUhwL2lURElmYk5QUGJUaXRTYTdiZ0YxdHZvZzJkUFVDZlpiZkZjOWhPZ2xRUGFOeWhVaFlWSi85L2MzL0hZSnQyGAAgACgAMM6hvqqeqo0DOABAAEocYVJDV0xnaEY5YjVJbnFLSUR2dUovanZRa0ZjPVoAZQAAAAAwATgA",
+   "version": 1
+}

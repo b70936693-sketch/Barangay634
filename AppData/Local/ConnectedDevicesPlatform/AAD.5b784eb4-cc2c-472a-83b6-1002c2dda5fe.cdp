@@ -1,0 +1,28 @@
+﻿{
+   "AfcDatabaseSettings" : {
+      "DatabaseInstanceId" : 0,
+      "LastUpdated" : "2025-02-10T02:24:11.686"
+   },
+   "AfsActivityTypes" : [ 0, 1, 3, 4, 7, 13, 16 ],
+   "AfsChannelUri" : "https://wns2-bl2p.notify.windows.com/?token=AwYAAADU5XdVEUSELBafo6pFqX9Pxe39CNR9dH1YXrd3UPoCw5IT0huND0fI8bTw3dqkkukRSZ3dp5fmBV1iZm%2bhkZYgXm6ydQB2HFpsnxcGbFLy3SpDjlHXuvmZRJt4IQtFTDsA5iocMJVMXd71L8d05my2",
+   "AfsEnvironment" : "prod",
+   "AfsSubscriptionId" : "58f3ac82-5dbc-1f85-aeca-7049bd2380e8",
+   "AfsSubscriptionUpdateTime" : "2025-05-13T08:33:57.028Z",
+   "BaseRegisteredInfoHash" : "",
+   "CNCNotificationChannelId" : "1;9957642181094002081",
+   "CNCNotificationUri" : "https://wns2-bl2p.notify.windows.com/?token=AwYAAADU5XdVEUSELBafo6pFqX9Pxe39CNR9dH1YXrd3UPoCw5IT0huND0fI8bTw3dqkkukRSZ3dp5fmBV1iZm%2bhkZYgXm6ydQB2HFpsnxcGbFLy3SpDjlHXuvmZRJt4IQtFTDsA5iocMJVMXd71L8d05my2",
+   "CNCNotificationUriExpirationTime" : "2025-06-11T03:17:10.000Z",
+   "CNCNotificationUriLastSynced" : "2025-05-13T08:33:51.075Z",
+   "DdsRegistrationExpiryTickCount" : 371154480304,
+   "Devices" : [],
+   "FormatVersion" : 12,
+   "LastRegisteredNotificationUri" : "",
+   "LastRegisteredNotificationUriExpirationTime" : "0000-00-00T00:00:00.000",
+   "LastSyncedTime" : "0000-00-00T00:00:00.000",
+   "LogicalDeviceId" : "lNO4XRu5thHVUk9pwtH7yAof70+887gJ7zpEdBkwIhA=",
+   "NeedsToRevokeChannel" : false,
+   "NextDataEncryptionKeyRolloverTime" : "0000-00-00T00:00:00.000",
+   "RegisteredInfoHash" : "",
+   "RegisteredWithStrongAuth" : true,
+   "StableUserId" : "AAD.5b784eb4-cc2c-472a-83b6-1002c2dda5fe"
+}
