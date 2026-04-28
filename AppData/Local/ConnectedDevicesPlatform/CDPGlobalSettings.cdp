@@ -26,6 +26,16 @@
          "active" : true,
          "activityStoreId" : "19F74006-513C-7610-539D-BA3CF29184F4",
          "stableUserId" : "AAD.5b784eb4-cc2c-472a-83b6-1002c2dda5fe"
+      },
+      {
+         "active" : true,
+         "activityStoreId" : "8B5E90C8-C4B2-38C1-DA25-AC3F2652CF70",
+         "stableUserId" : "54c695ce38390e50"
+      },
+      {
+         "active" : true,
+         "activityStoreId" : "6E5E2D05-B1EA-2D3A-CCB4-99E19A6C875F",
+         "stableUserId" : "b8a3872b850a9537"
       }
    ],
    "AfcPrivacySettings" : {
@@ -126,6 +136,14 @@
          "BlockedOperationFlags" : 0,
          "Scope" : {
             "PermisionScope" : "MicrosoftDevice.Accessibility",
+            "Type" : 11
+         },
+         "Source" : 1
+      },
+      {
+         "BlockedOperationFlags" : 0,
+         "Scope" : {
+            "PermisionScope" : "MicrosoftDevice.Apps",
             "Type" : 11
          },
          "Source" : 1
@@ -302,6 +320,14 @@
          "BlockedOperationFlags" : 0,
          "Scope" : {
             "PermisionScope" : "MicrosoftDevice.Accessibility",
+            "Type" : 12
+         },
+         "Source" : 1
+      },
+      {
+         "BlockedOperationFlags" : 0,
+         "Scope" : {
+            "PermisionScope" : "MicrosoftDevice.Apps",
             "Type" : 12
          },
          "Source" : 1
@@ -438,7 +464,7 @@
    "LargePayload.ThresholdBytes" : 65536,
    "LatestCdpUsedTime" : "0000-00-00T00:00:00.000",
    "LatestFixAccountToastTime" : {
-      "u:5b784eb4-cc2c-472a-83b6-1002c2dda5fe.4da98571-dcea-4839-8fb1-0bdd5dc969f9" : "2025-02-10T22:19:08.744"
+      "u:5b784eb4-cc2c-472a-83b6-1002c2dda5fe.4da98571-dcea-4839-8fb1-0bdd5dc969f9" : "2026-04-18T16:08:58.478"
    },
    "LowestRssiAllowedForBleDiscovery" : -75,
    "MaximumConcurrentBluetoothSends" : 5,
